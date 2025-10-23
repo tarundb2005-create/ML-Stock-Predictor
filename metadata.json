@@ -1,0 +1,5 @@
+{
+  "name": "ML Stock Price Predictor",
+  "description": "An AI-powered search engine that predicts the next 30 days of a stock's price using a machine learning model simulated by the Gemini API. Enter a stock ticker to see a visualized price chart and AI-generated analysis.",
+  "requestFramePermissions": []
+}
